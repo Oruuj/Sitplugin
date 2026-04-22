@@ -1,0 +1,9 @@
+name: SitPlugin
+version: '1.0'
+
+main: com.oruj.sit.sitPlugin.SitPlugin
+api-version: '26.1'
+
+commands:
+  sit:
+    description: Sit down
