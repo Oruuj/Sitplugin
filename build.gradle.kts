@@ -2,6 +2,9 @@ plugins {
     id("java-library")
 }
 
+group = "com.oruj"
+version = "1.1"
+
 repositories {
     mavenCentral()
     maven("https://hub.spigotmc.org/nexus/content/repositories/snapshots/")
@@ -21,5 +24,9 @@ tasks {
         filesMatching("plugin.yml") {
             expand(props)
         }
+    }
+    jar {
+        archiveBaseName.set("SitPlugin")
+        archiveVersion.set(version.toString())
     }
 }
